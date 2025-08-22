@@ -82,7 +82,6 @@ sudo pacman -S --noconfirm \
     firefox \
     python \
     python-pip \
-    python2 \
     nodejs \
     npm \
     ruby \
@@ -94,12 +93,9 @@ sudo pacman -S --noconfirm \
     strace \
     binwalk \
     foremost \
-    strings \
     hexedit \
-    steghide \
     exiftool \
     tcpdump \
-    tshark \
     aircrack-ng \
     unzip \
     p7zip \
@@ -108,8 +104,8 @@ sudo pacman -S --noconfirm \
     xmlstarlet \
     tree \
     htop \
-    neofetch
-
+    seclists
+    
 # Install packages from AUR
 print_section "Installing Packages from AUR"
 yay -S --noconfirm \
@@ -118,7 +114,7 @@ yay -S --noconfirm \
     ffuf-bin \
     feroxbuster \
     discord \
-    seclists
+    netexec
 
 # Install Python packages
 print_section "Installing Python Packages"
